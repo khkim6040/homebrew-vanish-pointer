@@ -1,6 +1,6 @@
 cask "vanish-pointer" do
-  version "0.1.1"
-  sha256 "e1805632cde2ef5159e1715c40f6987a74fd8f924fa8696bf065da19023ac06e"
+  version "0.2.0"
+  sha256 "55e9990220fd133f488eb822b7f42b96d7f53537c97fbdf3a9ec66bede6b9022"
 
   url "https://github.com/khkim6040/vanish-pointer/releases/download/v#{version}/VanishPointer-v#{version}.zip"
   name "VanishPointer"
